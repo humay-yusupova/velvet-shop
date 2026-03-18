@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap');
+
+:root {
+  --black: #1a1a1a;
+  --gold: #c5a059;
+  --white: #ffffff;
+  --gray: #f9f9f9;
+}
+
+body { margin: 0; font-family: 'Montserrat', sans-serif; background: var(--white); color: var(--black); }
+
+.promo-bar { background: var(--black); color: var(--white); text-align: center; padding: 10px; font-size: 0.7rem; letter-spacing: 2px; }
+
+.nav-main { display: flex; justify-content: space-between; align-items: center; padding: 30px 5%; border-bottom: 1px solid #eee; }
+.brand-logo { font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: bold; letter-spacing: 4px; }
+.nav-links span, .nav-icons span { margin: 0 15px; font-size: 0.8rem; cursor: pointer; letter-spacing: 1px; }
+
+.hero-banner { 
+  height: 80vh; 
+  background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1600');
+  background-size: cover;
+  background-position: center;
+  display: flex; align-items: center; justify-content: center; color: white; text-align: center;
+}
+.hero-content h1 { font-family: 'Playfair Display', serif; font-size: 4rem; margin: 10px 0; font-weight: 400; }
+.cta-btn { background: white; color: black; border: none; padding: 15px 40px; font-weight: bold; cursor: pointer; transition: 0.3s; }
+.cta-btn:hover { background: var(--black); color: white; }
+
+.section-title { text-align: center; margin: 60px 0; }
+.section-title h2 { font-family: 'Playfair Display', serif; font-size: 2.2rem; }
+
+.product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px; padding: 0 5%; margin-bottom: 80px; }
+.item-card { text-align: left; }
+.image-wrapper { position: relative; overflow: hidden; background: var(--gray); height: 400px; }
+.image-wrapper img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s; }
+.image-wrapper:hover img { transform: scale(1.05); }
+
+.quick-add { position: absolute; bottom: -50px; width: 100%; padding: 15px; background: rgba(255,255,255,0.9); border: none; cursor: pointer; transition: 0.3s; font-weight: 600; }
+.image-wrapper:hover .quick-add { bottom: 0; }
+
+.item-info { padding-top: 20px; }
+.item-cat { font-size: 0.7rem; color: #888; margin: 0; text-transform: uppercase; }
+.item-info h3 { font-size: 1rem; margin: 10px 0; font-weight: 400; }
+.item-price { font-weight: 600; color: var(--black); }
+
+.luxury-footer { background: var(--gray); padding: 80px 5%; text-align: center; }
+.email-sub { margin-top: 30px; display: flex; justify-content: center; }
+.email-sub input { padding: 15px; width: 300px; border: 1px solid #ccc; outline: none; }
+.email-sub button { padding: 15px 30px; background: var(--black); color: white; border: none; cursor: pointer; }
